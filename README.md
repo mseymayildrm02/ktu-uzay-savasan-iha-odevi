@@ -57,3 +57,4 @@ Formül yazma kısımlarında yapay zeka araçlarından yardım aldığım için
 
 ## Video
 
+https://drive.google.com/file/d/1vhlE1zJLuhHUcWHgIHRr4YVlBQBfV20Q/view?usp=sharing
